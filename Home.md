@@ -6,9 +6,9 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 
 #### _Reference Software Platform_
 
-- [Reference Platform Home](https://github.com/96boards/documentation/wiki/Reference-Platform-Home)
-- [Feedback and Support](https://github.com/96boards/documentation/wiki/Reference-Platform-Feedback-and-Support)
-- [Kernel Policy](https://github.com/96boards/documentation/wiki/RP-Kernel-Policy)
+- [Reference Platform Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
+- [Feedback and Support](https://github.com/linaro/documentation/wiki/Reference-Platform-Feedback-and-Support)
+- [Kernel Policy](https://github.com/linaro/documentation/wiki/RP-Kernel-Policy)
 
 ***
 
