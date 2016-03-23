@@ -1,4 +1,4 @@
-Welcome to the supporting documentation for <a href="http://96boards.org" target="_blank">96Boards</a>
+Welcome to the supporting documentation for <a href="http://linaro.org" target="_blank">Linaro</a>
 
 ### Contents
 
