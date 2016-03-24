@@ -6,13 +6,13 @@
 
 Used to switch from aarch32 to aarch64 and boot. First image to be flashed when in recovery mode.
 
-Tool specific to HiKey, and can be found at "https://github.com/96boards/l-loader":https://github.com/96boards/l-loader
+Tool specific to HiKey, and can be found at [https://github.com/96boards/l-loader](https://github.com/96boards/l-loader)
 
-As part of the build process, l-loader incorporates @bl1.bin@, and binary is named as @l-loader.bin@.
+As part of the build process, l-loader incorporates 'bl1.bin', and binary is named as 'l-loader.bin'.
 
 #### ARM Trusted Firmware
 
-Reference implementation of the ARM Trusted Firmware, based on the open source "ARM Trusted Firmware":https://github.com/ARM-software/arm-trusted-firmware project.
+Reference implementation of the ARM Trusted Firmware, based on the open source [ARM Trusted Firmware](https://github.com/ARM-software/arm-trusted-firmware) project.
 
 Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards/arm-trusted-firmware](https://github.com/96boards/arm-trusted-firmware).
 
