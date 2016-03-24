@@ -27,3 +27,11 @@
 Bugs will be reviewed and prioritized by the 96Boards team. For any bug report it is recommended to provide as much information as possible, and at the very list please include the name of the release you are using, the output of uname -a the output of dpkg -l to list all packages installed, as well, as the boot log (output of dmesg).
 
 For IRChat support, please go to the #96boards channel at [FreeNode](https://webchat.freenode.net).
+
+***
+
+<p align="left">
+  <b></b>
+  <a href="#">[Linaro Wiki](https://github.com/linaro/documentation/wiki/)</a> |
+  <a href="#">[96Boards Wiki](https://github.com/96boards/documentation/wiki/)</a>
+  <br>
