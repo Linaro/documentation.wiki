@@ -21,10 +21,6 @@ Welcome to the supporting documentation for <a href="http://linaro.org" target="
 
 ***
 
-#### _"How to" Guides_
-
-***
-
 Please refer to the side bar for additional links.
 
 <p align="left">
