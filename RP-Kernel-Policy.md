@@ -24,3 +24,11 @@ The end result, members of Linaro will in combination contribute to a kernel bra
   * `noup`: Patch is only needed for enabling pre-production HW or is only needed for local testing and won’t be pushed upstream. It will be fixed correctly upstream
   * `topost`: (to post) Patch isn’t posted to the list yet but posting is imminent. These patches will only be allowed very rarely solely at the discretion of the RP kernel maintainer
 1. Statistics will be published regularly on how much functionality is still out-of-tree for each platform and high-level highlights of status of upstreaming for each feature being carried out-of-tree.
+
+***
+
+<p align="left">
+  <b></b>
+  <a href="#">[Linaro Wiki](https://github.com/linaro/documentation/wiki/)</a> |
+  <a href="#">[96Boards Wiki](https://github.com/96boards/documentation/wiki/)</a>
+  <br>
