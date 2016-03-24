@@ -21,8 +21,8 @@ For more information about the Reference Software Platform project please watch 
 Choose Consumer Edition or Enterprise Edition to start setting up your instruction set. Download, build, and install your preferred Reference Platform operating system and/or components. Pre-built images and "build from source" options are available.
 
 - Reference Software - Consumer Edition ( [Build and Install](https://github.com/linaro/documentation/wiki/Reference-Platform-CE-Home) )
-   - [HiKey]()
-   - [DragonBoard™ 410c]()
+   - [HiKey](https://github.com/linaro/documentation/wiki/Reference-Platform-HiKey-Home)
+   - [DragonBoard™ 410c](https://github.com/linaro/documentation/wiki/Reference-Platform-DragonBoard™-410c-Home)
 - Reference Software - Enterprise Edition
    - [D02](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-D02-Home)
    - [Overdrive](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Overdrive-Home)
