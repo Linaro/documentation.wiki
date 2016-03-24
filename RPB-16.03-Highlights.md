@@ -87,3 +87,11 @@
 - ODPi based Hadoop
 - Spark 1.6
 - OpenJDK 8 (Linaro 16.03)
+
+***
+
+<p align="left">
+  <b></b>
+  <a href="#">[Linaro Wiki](https://github.com/linaro/documentation/wiki/)</a> |
+  <a href="#">[96Boards Wiki](https://github.com/96boards/documentation/wiki/)</a>
+  <br>
