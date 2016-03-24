@@ -1,6 +1,8 @@
-#### Building AOSP from source
+[<<< Back to Reference Platform HiKey Home](https://github.com/linaro/documentation/wiki/Reference-Platform-HiKey-Home)
 
-Additional AOSP repositories are hosted at:
+***
+
+Additional AOSP repositories are hosted here:
 - https://github.com/96boards/android_hardware_ti_wpan
 - https://github.com/96boards/android_device_linaro_hikey
 - https://github.com/96boards/android_manifest
