@@ -154,7 +154,7 @@ Congratulations! Your new kernel is now ready to be used by your HiKey.
 
 ### Boot Loader
 
-Please see [https://github.com/linaro/documentation/wiki/Reference-Bootloader-Hikey#building-from-source](https://github.com/linaro/documentation/wiki/Reference-Bootloader-Hikey#building-from-source) for instructions on how to built the boot loader from source.
+Please see [https://github.com/linaro/documentation/wiki/Reference-Platform-Bootloader-Hikey#building-from-source](https://github.com/linaro/documentation/wiki/Reference-Platform-Bootloader-Hikey#building-from-source) for instructions on how to built the boot loader from source.
 
 #### How to get and customize Debian packages source code
 
