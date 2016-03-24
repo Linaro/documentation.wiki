@@ -16,7 +16,7 @@ Reference implementation of the ARM Trusted Firmware, based on the open source [
 
 Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards/arm-trusted-firmware](https://github.com/96boards/arm-trusted-firmware).
 
-The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is  @bl1.bin@.
+The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is  'bl1.bin'.
 
 #### Tianocore EDK2 - UEFI
 
@@ -24,7 +24,7 @@ EDK2 is a modern, feature-rich, cross-platform firmware development environment 
 
 Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards/edk2](https://github.com/96boards/edk2).
 
-The binary containing EDK2 is @fip.bin@, and flashed with the fastboot identifier.
+The binary containing EDK2 is 'fip.bin', and flashed with the fastboot identifier.
 
 #### GRUB2
 
