@@ -16,18 +16,19 @@ For more information about the Reference Software Platform project please watch 
 
 ***
 
-#### QuickStart
+## QuickStart
 
 Choose Consumer Edition or Enterprise Edition to start setting up your instruction set. Download, build, and install your preferred Reference Platform operating system and/or components. Pre-built images and "build from source" options are available.
 
-- Reference Software - Consumer Edition
-   - [HiKey](https://github.com/linaro/documentation/wiki/Reference-Platform-HiKey-Home)
-   - [DragonBoard™ 410c](https://github.com/linaro/documentation/wiki/Reference-Platform-DragonBoard™-410c-Home)
-- Reference Software - Enterprise Edition
-   - [D02](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-D02-Home)
-   - [Overdrive](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Overdrive-Home)
-   - [X-Gene Mustang](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-X-Gene-Mustang-Home)
-   - [HP ProLiant m400](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-HP-m400-Home)
+#### Reference Software - Consumer Edition
+- [HiKey](https://github.com/linaro/documentation/wiki/Reference-Platform-HiKey-Home)
+- [DragonBoard™ 410c](https://github.com/linaro/documentation/wiki/Reference-Platform-DragonBoard™-410c-Home)
+
+#### Reference Software - Enterprise Edition
+- [D02](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-D02-Home)
+- [Overdrive](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Overdrive-Home)
+- [X-Gene Mustang](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-X-Gene-Mustang-Home)
+- [HP ProLiant m400](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-HP-m400-Home)
 
 Enterprise Test Reports: ([Debian](https://builds.96boards.org/releases/reference-platform/components/debian-installer/16.03/EE-Debian-RPB-16.03-TestReport.pdf) / [CentOS](https://builds.96boards.org/releases/reference-platform/components/centos-installer/16.03/EE-CentOS-RPB-16.03-TestReport.pdf))
 
