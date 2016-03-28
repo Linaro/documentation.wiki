@@ -7,17 +7,6 @@ Welcome to the supporting documentation for <a href="http://linaro.org" target="
 #### _Reference Software Platform_
 
 - [Reference Platform Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
-- [Feedback and Support](https://github.com/linaro/documentation/wiki/Reference-Platform-Feedback-and-Support)
-- [Kernel Policy](https://github.com/linaro/documentation/wiki/RP-Kernel-Policy)
-
-***
-
-#### _Hardware Specifications_
-
-- Consumer Edition (CE) Specification (<a href="https://github.com/96boards/documentation/blob/master/96BoardsCESpecificationv1.0-EA1.pdf" target="_blank">**View**</a>
- / [**Download PDF**](https://www.96boards.org/ce-specification))
-- Enterprise Edition (EE) Specification (<a href="https://github.com/96boards/documentation/blob/master/96BoardsEESpecificationv1.0.pdf" target="_blank">**View**</a>
- / [**Download PDF**](https://www.96boards.org/ee-specification))
 
 ***
 
