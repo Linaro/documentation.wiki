@@ -1,7 +1,7 @@
 #### Building AOSP from source
 
 Additional AOSP repositories are hosted at:
-* "https://github.com/96boards/android_device_linaro_db410c":https://github.com/96boards/android_device_linaro_db410c
+- [https://github.com/96boards/android_device_linaro_db410c](https://github.com/96boards/android_device_linaro_db410c)
 - [https://github.com/96boards/android_manifest](https://github.com/96boards/android_manifest)
 - [https://github.com/rsalveti/linux (branch qcomlt-4.4)](https://github.com/rsalveti/linux)
 - [https://github.com/robherring/mesa](https://github.com/robherring/mesa)
