@@ -49,7 +49,7 @@ Enterprise Test Reports: ([Debian](https://builds.96boards.org/releases/referenc
 Only Debian and CentOS are officially released and validated as part of the reference software platform project, but other distributions can be easily supported as well (just need kernel and installer changes).
 
 Extra resources for other distributions:
-* [Fedora 23](https://github.com/linaro/documentation/wiki/Installing-Fedora-23)
+* [Fedora 23](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Installing-Fedora-23)
 
 ### Enterprise Software Components
 
