@@ -151,7 +151,7 @@ ntinue with a text mode installation?
 
 For the text mode installer, just enter `2` and follow the instructions available in the console.
 
-Menu items without that are not @[x]@ must be set. Enter the menu number associated with the menu in order to configure it.
+Menu items without that are not `[x]` must be set. Enter the menu number associated with the menu in order to configure it.
 
 ### Finishing the installation
 
