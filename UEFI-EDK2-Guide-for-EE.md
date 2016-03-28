@@ -261,4 +261,4 @@ There is currently no easy way to update just the UEFI/EDK2 firmware, so please 
 ### Links and References:
 
 - [ARM - Using Linaro's deliverables on Juno](https://community.arm.com/docs/DOC-10804)
-- [ARM - FAQ: General troubleshooting on the Juno]https://community.arm.com/docs/DOC-8396)
+- [ARM - FAQ: General troubleshooting on the Juno](https://community.arm.com/docs/DOC-8396)
