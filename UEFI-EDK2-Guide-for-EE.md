@@ -87,8 +87,8 @@ ${UEFI_TOOLS_DIR}/uefi-build.sh -b DEBUG -a $ARMTF_DIR juno
 
 The output files:
 
-- 'Build/ArmJuno/DEBUG_GCC49/FV/bl1.bin'
-- 'Build/ArmJuno/DEBUG_GCC49/FV/fip.bin'
+- `Build/ArmJuno/DEBUG_GCC49/FV/bl1.bin`
+- `Build/ArmJuno/DEBUG_GCC49/FV/fip.bin`
 
 #### Building UEFI/EDK2 for D02
 
@@ -114,7 +114,7 @@ ${UEFI_TOOLS_DIR}/uefi-build.sh -b DEBUG d02
 
 The output file:
 
-- 'Build/Pv660D02/DEBUG_GCC49/FV/PV660D02.fd'
+- `Build/Pv660D02/DEBUG_GCC49/FV/PV660D02.fd`
 
 #### Building UEFI/EDK2 for Overdrive
 
@@ -201,30 +201,30 @@ First make sure the built firmware is available in your FTP server ('PV660D02.fd
 cp PV660D02.fd /srv/tftp/
 ```
 
-Now follow the steps bellow in order to fetch and flash the new firmware:
+Now follow the steps below in order to fetch and flash the new firmware:
 
-- Power off the board and unplug the power supply.
-- Push the dial switch **3. CPU0_SPI_SEL** to **off** (check [http://open-estuary.com/d02-2/](http://open-estuary.com/d02-2/) for the board picture)
+1. Power off the board and unplug the power supply.
+2. Push the dial switch **3. CPU0_SPI_SEL** to **off** (check [http://open-estuary.com/d02-2/](http://open-estuary.com/d02-2/) for the board picture)
    - The board has two SPI flash chips, and this switch selects which one to boot from.
-- Power on the device, stop the boot from the serial console, and get into the the 'Embedded Boot Loader (EBL)' shell
-- Push the dial switch **3. CPU0_SPI_SEL** to **on**
+3. Power on the device, stop the boot from the serial console, and get into the the 'Embedded Boot Loader (EBL)' shell
+4. Push the dial switch **3. CPU0_SPI_SEL** to **on**
    - **NOTE:** make sure to run the step above before running 'biosupdate' (as it modifies the flash), or else the backup BIOS will also be modified and there will be no way to unbrick the board (unless sending it back to Huawei).
-- Download and flash the firmware file from the FTP server:
+5. Download and flash the firmware file from the FTP server:
 'biosupdate <server ip> -u <user> -p <password> -f <UEFI image file name> master' like
 'D02 > biosupdate 10.0.0.10 -u anonymous -p anonymous -f PV660D02.fd master'
-- Exit the EBL console and reboot the board
+6. Exit the EBL console and reboot the board
 
 ##### Upgrading firmware
 
 There are 2 options for updating the firmware, first via network and the second via USB storage.
 
 Network upgrade:
-- Make sure the built firmware is available in your FTP server ('PV660D02.fd')
-- Stop UEFI boot, select 'Boot Manager' then 'Embedded Boot Loader (EBL)'
-- Download and flash the firmware file from the FTP server:
+1. Make sure the built firmware is available in your FTP server ('PV660D02.fd')
+2. Stop UEFI boot, select 'Boot Manager' then 'Embedded Boot Loader (EBL)'
+3 Download and flash the firmware file from the FTP server:
 'biosupdate <server ip> -u <user> -p <password> -f <UEFI image file name> master', like
 'D02 > biosupdate 10.0.0.10 -u anonymous -p anonymous -f PV660D02.fd master'
-- Exit the EBL console and reboot the board
+4. Exit the EBL console and reboot the board
 
 USB storage upgrade:
 - Copy the '.fd' file to a FAT32 partition on USB (UEFI can only recognize FAT32 file system), then run the following command (from **EBL**):
