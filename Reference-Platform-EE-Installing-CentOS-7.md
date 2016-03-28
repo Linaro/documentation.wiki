@@ -4,7 +4,7 @@ This guide is not to be a replacement of the official CentOS Installer documenta
 
 ### Setting up the TFTP server
 
-Back to your dnsmasq server (check [this link](https://github.com/96boards/documentation/wiki/DHCP-TFTP-server-for-UEFI-distro-network-installers) for instructions on how to setup your own TFTP/DCHP server), download the required CentOS 7 installer files at your tftp-root directory. In this example, this directory is configured to `/srv/tftp`.
+Back to your dnsmasq server (check [this link](https://github.com/linaro/documentation/wiki/RP-EE-DHCP-TFTP-server-for-UEFI-distro-network-installers) for instructions on how to setup your own TFTP/DCHP server), download the required CentOS 7 installer files at your tftp-root directory. In this example, this directory is configured to `/srv/tftp`.
 
 Downloading required Grub 2 UEFI files:
 
