@@ -4,13 +4,13 @@ This post concentrates on Running Hadoop after [installing](https://github.com/l
  We need to create a dedicated user (hduser) for running Hadoop. This user needs to be added to hadoop usergroup:
 
 ```shell
-sudo useradd -G hadoop houser
+sudo useradd -G hadoop hduser
 ```
 
 give a password for hduser
 
 ```shell
-sudo passwd houser
+sudo passwd hduser
 ```
 
 Add hduser to sudoers list  
@@ -23,13 +23,13 @@ sudo adduser hduser sudo
 On Centos:
 
 ```shell
-sudo usermod -G wheel houser
+sudo usermod -G wheel hduser
 ```
 
 Switch to hduser:
 
 ```shell
-sudo su - houser
+sudo su - hduser
 ```
 
 # Generate ssh key for hduser
@@ -275,7 +275,7 @@ for i in hadoop-hdfs-namenode hadoop-hdfs-datanode ; do sudo service $i stop; do
 ```shell
 sudo groupadd supergroup
 
-sudo usermod -g supergroup houser
+sudo usermod -g supergroup hduser
 ```
 
 *  If for some weird reason, if you notice the config files (core-site.xml, hdfs-site.xml, etc) are empty.
