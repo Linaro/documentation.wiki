@@ -40,7 +40,6 @@ Enterprise Test Reports: ([Debian](https://builds.96boards.org/releases/referenc
 - [Report a bug](https://github.com/linaro/documentation/wiki/Reference-Platform-bugs)
 - [Feedback and Support](https://github.com/linaro/documentation/wiki/Reference-Platform-Feedback-and-Support)
 - [Kernel Policy](https://github.com/linaro/documentation/wiki/RP-Kernel-Policy)
-- [FAQ](https://github.com/linaro/documentation/wiki/Reference-Platform-FAQ)
 
 ***
 
