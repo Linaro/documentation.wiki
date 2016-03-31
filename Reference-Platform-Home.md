@@ -12,7 +12,8 @@ For more information about the Reference Software Platform project please watch 
   <b>Announcements</b><br>
   <a href="#">[RPB 16.03 Highlights](https://github.com/linaro/documentation/wiki/RPB-16.03-Highlights)</a> |
   <a href="#">[Known Issues](https://github.com/linaro/documentation/wiki/RPB-16.03-Known-Issues)</a> |
-  <a href="#">[Kernel Roadmap](https://github.com/linaro/documentation/wiki/RP-Kernel-Roadmap)</a>
+  <a href="#">[Kernel Roadmap](https://github.com/linaro/documentation/wiki/RP-Kernel-Roadmap)</a> |
+  <a href="#">[RPB 16.06 Status](https://github.com/Linaro/documentation/wiki/RP-16.06-ReleaseStatus)</a>
   <br>
 
 ***
