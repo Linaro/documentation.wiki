@@ -276,6 +276,6 @@ cd <pkg-version>
 dpkg-buildpackage -b -us -uc
 ```
 
-#### TODO
+#### TO-DO
 
 - Explain how to build the rootfs from source
