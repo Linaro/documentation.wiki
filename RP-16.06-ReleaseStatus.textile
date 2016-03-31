@@ -1,4 +1,4 @@
-h2. Reference Platform Release Status - 16.06
+h2. Reference Platform Release Status - 16.06 
 
 h3. Release Schedule
 
