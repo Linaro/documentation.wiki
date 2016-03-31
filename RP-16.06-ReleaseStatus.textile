@@ -19,7 +19,7 @@ Schedule for the Core, CE Debian, CE AOSP and Enterprise deliverables:
 
 h3. Release Backlog
 
-Available at https://docs.google.com/document/d/1utMREYtMKmC0eRM3duWCNTJ1oMNPPxMnvB_TTUOcWqg/edit (needs Linaro account due confidential information).
+Available at "google docs":https://docs.google.com/document/d/1utMREYtMKmC0eRM3duWCNTJ1oMNPPxMnvB_TTUOcWqg/edit (needs Linaro account due confidential information).
 
 Public goals:
 * TBD
