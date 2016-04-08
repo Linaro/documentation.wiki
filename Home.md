@@ -6,8 +6,8 @@ Welcome to the supporting documentation for <a href="http://linaro.org" target="
 
 #### _Reference Software Platform_
 
-- [Reference Platform Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
-
+- [Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
+- [OpenEmbedded](https://github.com/linaro/documentation/wiki/Reference-Platform-OpenEmbedded)
 ***
 
 Please refer to the side bar for additional links.
@@ -19,4 +19,3 @@ Please refer to the side bar for additional links.
   <br>
 
 <a href="http://96boards.org" target="_blank"><img src="http://i.imgur.com/IjStasg.png" data-canonical-src="http://i.imgur.com/IjStasg.png" width="120" height="80" /></a>
-
