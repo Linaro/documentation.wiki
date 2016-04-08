@@ -1,5 +1,7 @@
 [<<< Back to Linaro Documentation Home](https://github.com/Linaro/documentation/wiki)
 
+***
+
 This wiki page provides instructions to get started with OpenEmbedded and the Yocto Project using the 96boards OpenEmbedded Reference Software Platform.
  
 # Introduction
