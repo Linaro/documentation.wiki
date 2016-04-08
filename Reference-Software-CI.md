@@ -6,6 +6,7 @@
 
 List of current CI jobs ([ci.linaro.org](https://ci.linaro.org/)) which are maintained as part of the Reference Software Platform lead project.
 
+
 - [Reference GRUB](https://ci.linaro.org/view/96boards/job/96boards-reference-grub-efi-arm64/)
    - Created so we can start moving the grub logic into a more desktop-standard behavior
    - Grub built to search for the root file system via labels, and loads kernel, initrd and grub.conf from the rootfs (system partition)
@@ -27,6 +28,7 @@ List of current CI jobs ([ci.linaro.org](https://ci.linaro.org/)) which are main
 - [Reference Kernel - Enterprise](https://ci.linaro.org/view/96boards/job/96boards-reference-kernel-enterprise/)
    - Consumes and build the common kernel tree for Enterprise, maintained by Amit
    - Job responsible for producing the kernel used by the EE RPBs
+
 
 - [Reference Build - AOSP](https://ci.linaro.org/view/96boards/job/96boards-reference-platform-aosp/)
    - Same tree and job previously done by Vishal
