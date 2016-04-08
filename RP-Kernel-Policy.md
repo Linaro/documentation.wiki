@@ -9,6 +9,7 @@ The end result, members of Linaro will in combination contribute to a kernel bra
 
 ## Rules
 1. Patches will not break the single multi-platform kernel that is shipped as part of the RP
+1. Each patch will ensure that it doesn't break the kernel build and booting. e.g. It is not OK for patches 1-3 to break the build and then patch 4 in a series fixing the build. Tools such at [git test-sequence](http://dustin.sallings.org/2010/03/28/git-test-sequence.html) can help automate this testing for a topic branch.
 1. In general, kernel patches will be accepted in the RP kernel (for staging) only if they’re undergoing review on LKML or other relevant upstream (not @linaro.org) mailing lists first
 1. Patches will be dropped from the RP kernel tree in the following cases:
   * Patch has been rejected upstream and maintainer has outlined a different approach to take
@@ -21,7 +22,7 @@ The end result, members of Linaro will in combination contribute to a kernel bra
   * `fromlist`: Patch is picked up from a public mailing list where it is being reviewed
   * `fromtree`: Patch is picked up from a subsystem maintainer tree where it is already queued for merging
   * `temphack`: Patch is needed temporarily until some underlying code is fixed or refactored correctly upstream
-  * `noup`: Patch is only needed for enabling pre-production HW or is only needed for local testing and won’t be pushed upstream. It will be fixed correctly upstream
+  * `noup`: Patch is only needed for enabling pre-production HW or is only needed for local testing and won’t be pushed upstream. The problem will be fixed correctly upstream
   * `topost`: (to post) Patch isn’t posted to the list yet but posting is imminent. These patches will only be allowed very rarely solely at the discretion of the RP kernel maintainer
 1. Statistics will be published regularly on how much functionality is still out-of-tree for each platform and high-level highlights of status of upstreaming for each feature being carried out-of-tree.
 
