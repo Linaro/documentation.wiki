@@ -18,7 +18,7 @@ The end result, members of Linaro will in combination contribute to a kernel bra
 1. Changes to common core code will require signoff from the relevant kernel maintainer at Linaro
 1. Members will designate an engineer who is responsible for each patch series and will address the questions/comments from the tree maintainers
 1. Patches can only be accepted for HW platforms that are shared with Linaro
-1. Each out-of-tree patch will be tagged with one of the following keywords to allow easy accounting and tracking their progress upstream:
+1. Each out-of-tree patch will be tagged (by the RPK maintainer) with one of the following keywords to allow easy accounting and tracking their progress upstream:
   * `fromlist`: Patch is picked up from a public mailing list where it is being reviewed
   * `fromtree`: Patch is picked up from a subsystem maintainer tree where it is already queued for merging
   * `temphack`: Patch is needed temporarily until some underlying code is fixed or refactored correctly upstream
