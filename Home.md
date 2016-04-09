@@ -6,8 +6,8 @@ Welcome to the supporting documentation for <a href="http://linaro.org" target="
 
 #### _Reference Software Platform_
 
-- [Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
-- [OpenEmbedded](https://github.com/linaro/documentation/wiki/Reference-Platform-OpenEmbedded)
+- [Reference Platform Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home)
+- [Reference Platform and OpenEmbedded](https://github.com/linaro/documentation/wiki/Reference-Platform-OpenEmbedded)
 - [Reference Software CI](https://github.com/linaro/documentation/wiki/Reference-Software-CI)
 
 ***
