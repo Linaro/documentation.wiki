@@ -1,4 +1,4 @@
-Welcome to the supporting documentation for <a href="http://linaro.org" target="_blank">Linaro</a>
+Welcome to the supporting documentation for <a href="http://linaro.org" target="_blank">Linaro</a> and the Reference Software Platform
 
 ### Contents
 
