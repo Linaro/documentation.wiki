@@ -24,6 +24,8 @@ At the time of the 16.03 release, the kernel is based on *4.4.0*.
 
 Booting from the network is not yet supported due lack of a binary UEFI driver for RTL8111GS, so installing from a physical medium is required (CD-ROM, SATA disk). USB and micro SD is not yet recognized by the UEFI firmware.
 
+The on-board ethernet device is not yet working with EDK2 + Reference Platform Kernel, so please use a PCI-e network card instead (any that is known to work with Linux).
+
 ##### Flashing the firmware
 
 Follow the instructions available as part of the [UEFI EDK2 Guide](https://github.com/linaro/documentation/wiki/UEFI-EDK2-Guide-for-EE#amd-overdrive) in order to flash your LeMaker Cello. The tested flashing process requires [DediProg SF100](http://www.dediprog.com/pd/spi-flash-solution/SF100), but a board like the [SPI Hook](http://www.tincantools.com/SPI_Hook.html) should also be compatible with it (not yet tested).
