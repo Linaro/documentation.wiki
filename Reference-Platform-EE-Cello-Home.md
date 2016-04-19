@@ -2,13 +2,15 @@
 
 ***
 
-### Overdrive
+### Cello
 
 ***
 
 ### Boot Firmware
 
-The [UEFI/EDK2 guide for EE](https://github.com/linaro/documentation/wiki/UEFI-EDK2-Guide-for-EE) provides information on how to flash the boot firmware for Overdrive (AMI Bios).
+The [UEFI/EDK2 guide for EE](https://github.com/linaro/documentation/wiki/UEFI-EDK2-Guide-for-EE) provides information on how to flash the boot firmware for Overdrive (EDK2).
+
+Source code and binaries are still not yet public.
 
 ### Reference Platform Kernel
 
