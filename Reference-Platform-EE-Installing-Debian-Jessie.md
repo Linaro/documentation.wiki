@@ -242,7 +242,7 @@ dhcp-boot=debian-installer/arm64/bootnetaa64.efi
 
 Together with the debian-installer netboot files, a minimal ISO is also provided containing the same installer, which can be loaded as normal boot disk media.
 
-Making a bootable USB stick / microSD card (attention to **/dev/sdX**, make sure that it is your target device first):
+Making a bootable SATA disk / USB stick / microSD card (attention to **/dev/sdX**, make sure that it is your target device first):
 
 ```
 wget https://builds.96boards.org/releases/reference-platform/components/debian-installer/16.03/mini.iso
@@ -250,11 +250,11 @@ sudo cp mini.iso /dev/sdX
 sync
 ```
 
-Please refer to the [debian-manual](https://www.debian.org/releases/jessie/amd64/ch04s03.html.en) for a more complete guide on creating a CD, USB stick or micro SD with the minimal ISO.
+Please refer to the [debian-manual](https://www.debian.org/releases/jessie/amd64/ch04s03.html.en) for a more complete guide on creating a CD, SATA disk, USB stick or micro SD with the minimal ISO.
 
 ## Booting the installer
 
-Now boot your platform of choice, selecting PXE boot when presented by UEFI (make sure to boot with the right network interface, in case more than one is available).
+If you are booting the installer from the network, simply select PXE boot when presented by UEFI (make sure to boot with the right network interface, in case more than one is available). In case you are booting with the minimal ISO via SATA / USB / microSD, simply select the right boot option in UEFI.
 
 You should see the following (using AMD Seattle's Overdrive as example):
 
