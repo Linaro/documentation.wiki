@@ -87,7 +87,7 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 - Use **96b/releases/2016.03** if you want the same version used by the 16.03 release
 
 ```shell
-$ git clone -b 96b-kernelci http://github.com/96boards/linux.git
+$ git clone -b 96b/releases/2016.03 http://github.com/96boards/linux.git
 ```
 
 - Cloning the kernel may take a few minutes
