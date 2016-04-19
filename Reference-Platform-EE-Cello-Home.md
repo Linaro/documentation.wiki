@@ -2,7 +2,7 @@
 
 ***
 
-### Cello
+### LeMaker Cello
 
 ***
 
@@ -21,8 +21,6 @@ Since we use the same kernel config with all our builds and distributions, it is
 At the time of the 16.03 release, the kernel is based on *4.4.0*.
 
 ### Quick Start
-
-#### LeMaker Cello
 
 Booting from the network is not yet supported due lack of a binary UEFI driver for RTL8111GS, so installing from a physical medium is required (CD-ROM, SATA, microSD). USB is not yet supported by the firmware due a bug in the EDK2 (PCI-e related).
 
