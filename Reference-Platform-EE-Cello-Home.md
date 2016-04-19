@@ -31,7 +31,7 @@ Follow the instructions available as part of the [UEFI EDK2 Guide](https://githu
 ### Distro Installers
 
 Install instructions for the tested/supported distributions:
-* [Debian 8.x 'Jessie'](https://github.com/Linaro/documentation/wiki/Reference-Platform-EE-Installing-Debian-Jessie#loading-debian-installer-from-the-minimal-cd)
+* [Debian 8.x 'Jessie'](https://github.com/Linaro/documentation/wiki/Reference-Platform-EE-Installing-Debian-Jessie#loading-debian-installer-from-the-minimal-cd) - Using the minimum ISO
 * [CentOS 7](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Installing-CentOS-7)
 
 #### Other distributions
