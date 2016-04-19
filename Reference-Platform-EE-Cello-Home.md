@@ -22,7 +22,7 @@ At the time of the 16.03 release, the kernel is based on *4.4.0*.
 
 ### Quick Start
 
-Booting from the network is not yet supported due lack of a binary UEFI driver for RTL8111GS, so installing from a physical medium is required (CD-ROM, SATA, microSD). USB is not yet supported by the firmware due a bug in the EDK2 (PCI-e related).
+Booting from the network is not yet supported due lack of a binary UEFI driver for RTL8111GS, so installing from a physical medium is required (CD-ROM, SATA disk). USB and micro SD is not yet recognized by the UEFI firmware.
 
 ##### Flashing the firmware
 
@@ -31,7 +31,7 @@ Follow the instructions available as part of the [UEFI EDK2 Guide](https://githu
 ### Distro Installers
 
 Install instructions for the tested/supported distributions:
-* [Debian 8.x 'Jessie'](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Installing-Debian-Jessie)
+* [Debian 8.x 'Jessie'](https://github.com/Linaro/documentation/wiki/Reference-Platform-EE-Installing-Debian-Jessie#loading-debian-installer-from-the-minimal-cd)
 * [CentOS 7](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-Installing-CentOS-7)
 
 #### Other distributions
