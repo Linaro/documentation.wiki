@@ -2,17 +2,18 @@
 
 This guide is not to be a replacement of the official Debian Installer documentation, but instead be a quick walkthrough for the network installer. You can find the original documentation at [https://www.debian.org/releases/jessie/arm64/index.html.en](https://www.debian.org/releases/jessie/arm64/index.html.en)
 
+### Debian Installer
+
+The released debian-installer from Debian Jessie contains a kernel based on 3.16, which doesn't yet provide support for development boards used by the reference software project. For a complete enterprise experience (including support for tip-based kernel with ACPI support and additional platforms), we also build and publish a custom debian installer that incorporates a more recent kernel.
+
+Our custom installer changes nothing more than the kernel, and you can also find the instructions to build it from source at the end of this document.
+
+## Loading debian-installer from the network
 ### Setting up the TFTP server
 
 Back to your dnsmasq server (check [this link](https://github.com/linaro/documentation/wiki/RP-EE-DHCP-TFTP-server-for-UEFI-distro-network-installers) for instructions on how to setup your own TFTP/DCHP server), download the required Debian installer files at your tftp-root directory. In this example, this directory is configured to `/srv/tftp`.
 
 Since the kernel, initrd and GRUB 2 is part of the debian-installer tarball (`netboot.tar.gz`), that is the only file you will need to download and use.
-
-#### Debian Installer
-
-The released debian-installer from Debian Jessie contains a kernel based on 3.16, which doesn't yet provide support for development boards used by the reference software project. For a complete enterprise experience (including support for tip-based kernel with ACPI support and additional platforms), we also build and publish a custom debian installer that incorporates a more recent kernel.
-
-Our custom installer changes nothing more than the kernel, and you can also find the instructions to build it from source at the end of this document.
 
 #### Downloading debian-installer:
 
@@ -237,8 +238,21 @@ Now just make sure that `/etc/dnsmasq.conf` is pointing out to the right boot fi
 ```shell
 dhcp-boot=debian-installer/arm64/bootnetaa64.efi
 ```
+## Loading debian-installer from the minimal CD
 
-### Booting the installer
+Together with the debian-installer netboot files, a minimal ISO is also provided containing the same installer, which can be loaded as normal boot disk media.
+
+Making a bootable USB stick / microSD card (attention to **/dev/sdX**, make sure that it is your target device first):
+
+```
+wget https://builds.96boards.org/releases/reference-platform/components/debian-installer/16.03/mini.iso
+sudo cp debian.iso /dev/sdX
+sync
+```
+
+Please refer to the [debian-manual](https://www.debian.org/releases/jessie/amd64/ch04s03.html.en) for a more complete guide on creating a CD, USB stick or micro SD with the minimal ISO.
+
+## Booting the installer
 
 Now boot your platform of choice, selecting PXE boot when presented by UEFI (make sure to boot with the right network interface, in case more than one is available).
 
