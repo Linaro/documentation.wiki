@@ -246,7 +246,7 @@ Making a bootable USB stick / microSD card (attention to **/dev/sdX**, make sure
 
 ```
 wget https://builds.96boards.org/releases/reference-platform/components/debian-installer/16.03/mini.iso
-sudo cp debian.iso /dev/sdX
+sudo cp mini.iso /dev/sdX
 sync
 ```
 
