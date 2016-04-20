@@ -6,6 +6,12 @@
 
 ***
 
+### Critical Bug List
+
+Due several bugs with the stock firmware, we're unable to install the reference distros simply because we can't yet get network (on-board/pci-e/usb) to work.
+
+Please check bugs [2194](https://bugs.linaro.org/show_bug.cgi?id=2194), [2195](https://bugs.linaro.org/show_bug.cgi?id=2195), [2196](https://bugs.linaro.org/show_bug.cgi?id=2196) and [2197](https://bugs.linaro.org/show_bug.cgi?id=2197).
+
 ### Boot Firmware
 
 The [UEFI/EDK2 guide for EE](https://github.com/linaro/documentation/wiki/UEFI-EDK2-Guide-for-EE) provides information on how to flash the boot firmware for Cello (EDK2).
@@ -23,8 +29,6 @@ At the time of the 16.03 release, the kernel is based on *4.4.0*.
 ### Quick Start
 
 Booting from the network is not yet supported due lack of a binary UEFI driver for RTL8111GS, so installing from a physical medium is required (CD-ROM, SATA disk). USB and micro SD is not yet recognized by the UEFI firmware.
-
-The on-board ethernet device is not yet working with EDK2 + Reference Platform Kernel, so please use a PCI-e network card instead (any that is known to work with Linux).
 
 ##### Flashing the firmware
 
