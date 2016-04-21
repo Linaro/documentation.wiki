@@ -232,7 +232,7 @@ USB storage upgrade:
 
 On EBL fs1 is for USB first partition, while fs0 the ramdisk.
 
-#### AMD Overdrive
+#### AMD Overdrive / HuskyBoard / Cello
 
 ##### Clean flash
 
@@ -252,7 +252,7 @@ Now just flash the new firmware:
 dpcmd --type MX25L12835F -p FIRMWARE.rom
 ```
 
-Then just power cycle the Overdrive, and the board should see and use the new firmware.
+Then just power cycle the board, and it should boot with the new firmware.
 
 ##### Upgrading firmware
 
