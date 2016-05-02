@@ -287,17 +287,17 @@ The files 'fip.bin', 'l-loader.bin' and 'ptable-linux-8g.img' are now built. All
 
 #### EFI boot partition
 
-The boot partition is a 64MB FAT partition only contains fastboot.efi, GRUB2 and the dtb file used (same one provided by the kernel).
+The boot partition is a 64MB FAT partition only contains fastboot.efi and GRUB2, since the grub.cfg, kernel, initrd and device tree are all loaded from the root file system (grubaa64.efi searches for rootfs label/boot/grub/grub.cfg).
 
 ```shell
-wget https://builds.96boards.org/snapshots/reference-platform/components/grub/latest/grubaa64.efi -O grubaa64.efi
+wget https://builds.96boards.org/snapshots/reference-platform/components/grub/latest/grubaa64.efi
 mkdir boot-fat
 dd if=/dev/zero of=boot-fat.uefi.img bs=512 count=131072
-sudo mkfs.fat -n "BOOT IMG" boot-fat.uefi.img
+sudo mkfs.fat -n "boot" boot-fat.uefi.img
 sudo mount -o loop,rw,sync boot-fat.uefi.img boot-fat
-sudo cp hi6220-hikey.dtb boot-fat/hi6220-hikey.dtb
-sudo cp AndroidFastbootApp.efi boot-fat/fastboot.efi
-sudo cp grubaa64.efi boot-fat/grubaa64.efi
+sudo mkdir -p boot-fat/EFI/BOOT
+sudo cp fastboot.efi boot-fat/EFI/BOOT/fastboot.efi
+sudo cp grubaa64.efi boot-fat/EFI/BOOT/grubaa64.efi
 sudo umount boot-fat
 sudo mv boot-fat.uefi.img hikey-boot-linux-VERSION.uefi.img
 rm -rf boot-fat
