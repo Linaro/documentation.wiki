@@ -106,7 +106,6 @@ $ cd linux
 - From with in kernel directory execute the following command:
 
 ```shell
-$ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- defconfig distro.config
 $ cp arch/arm64/configs/distro.config .config
 $ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- oldconfig
 ```
