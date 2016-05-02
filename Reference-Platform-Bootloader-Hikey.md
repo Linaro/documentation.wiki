@@ -137,12 +137,12 @@ usb 1-2.1: SerialNumber: 0123456789ABCDEF
 Since fastboot is supported by l-loader, to flash the remaining files just use fastboot directly:
 
 ```shell
-sudo fastboot flash ptable ptable-linux.img
+sudo fastboot flash ptable ptable-linux-8g.img
 sudo fastboot flash fastboot fip.bin
 sudo fastboot flash boot hikey-boot-linux-*.uefi.img
 ```
 
-Remember to always flash ptable first, unless you already know the partition table that was flashed last.
+Remember to always flash the partition table first (ptable), unless you already know the partition table that was flashed last.
 
 #### Rebooting into UEFI
 
