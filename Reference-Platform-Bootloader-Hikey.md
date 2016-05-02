@@ -53,11 +53,11 @@ Latest UEFI snapshot build is published at [http://builds.96boards.org/snapshots
 In order to flash from scratch (recovery mode), download the following files:
 - [l-loader.bin](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/l-loader.bin)
 - [fip.bin](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/fip.bin)
-- [ptable-linux.img](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-linux.img) for Debian/CentOS/Fedora
-- [ptable-aosp.img](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-aosp.img) for Android AOSP
+- [ptable-linux-8g.img](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-linux-8g.img) for Debian/CentOS/Fedora
+- [ptable-aosp-8g.img](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-aosp-8g.img) for Android AOSP
 - [hisi-idt.py](https://raw.githubusercontent.com/96boards/burn-boot/master/hisi-idt.py) for the HiKey recovery tool
 
-The main difference between Debian and AOSP is the partition table that gets used, so you need to pick the right partition table (ptable*.img) and the right boot image for the distribution you want to use.
+The main difference between Debian and AOSP is the partition table that gets used, so you need to pick the right partition table (ptable*.img) and the right boot image for the distribution you want to use. Also, if you are using the **CircuitCo** HiKey, make sure to select the **4G** partition table files instead.
 
 For the boot files (from the reference builds):
 - [hikey-boot-linux-VERSION.uefi.img.gz](http://builds.96boards.org/snapshots/reference-platform/debian/latest/hikey/hikey-boot-linux-*.uefi.img.gz) for Debian
@@ -68,7 +68,7 @@ For example, to download the latest UEFI build and Debian boot file:
 ```shell
 wget http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/l-loader.bin
 wget http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/fip.bin
-wget http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-linux.img
+wget http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-linux-8g.img
 wget https://raw.githubusercontent.com/96boards/burn-boot/master/hisi-idt.py
 wget http://builds.96boards.org/snapshots/reference-platform/debian/latest/hikey/hikey-boot-linux-*.uefi.img.gz
 gunzip hikey-boot-linux-*.uefi.img.gz
