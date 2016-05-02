@@ -6,25 +6,31 @@
 
 Used to switch from aarch32 to aarch64 and boot. First image to be flashed when in recovery mode.
 
-Tool specific to HiKey, and can be found at [https://github.com/96boards-hikey/l-loader](https://github.com/96boards-hikey/l-loader)
+Tool specific to HiKey, and can be found at [https://github.com/96boards-hikey/l-loader](https://github.com/96boards-hikey/l-loader) (latest to be found at branch **hikey-aosp**).
 
-As part of the build process, l-loader incorporates 'bl1.bin', and binary is named as 'l-loader.bin'.
+As part of the build process, l-loader incorporates 'bl1.bin' and 'bl2u.bin', and binary is named as 'l-loader.bin'.
 
 #### ARM Trusted Firmware
 
 Reference implementation of the ARM Trusted Firmware, based on the open source [ARM Trusted Firmware](https://github.com/ARM-software/arm-trusted-firmware) project.
 
-Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards/arm-trusted-firmware](https://github.com/96boards/arm-trusted-firmware).
+Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards-hikey/arm-trusted-firmware.git](https://github.com/96boards-hikey/arm-trusted-firmware.git) (latest to be found at branch **hikey-aosp**).
 
-The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is  'bl1.bin'.
+The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is 'bl1.bin' plus 'bl2u.bin'.
 
 #### Tianocore EDK2 - UEFI
 
 EDK2 is a modern, feature-rich, cross-platform firmware development environment for the UEFI and PI specifications.
 
-Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards/edk2](https://github.com/96boards/edk2).
+Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards-hikey/edk2](https://github.com/96boards-hikey/edk2) (latest to be found at branch **hikey-aosp**).
 
-The binary containing EDK2 is 'fip.bin', and flashed with the fastboot identifier.
+The binary containing EDK2 is 'fip.bin', and flashed with the _fastboot_ identifier.
+
+##### Open Platform Package for EDK2
+
+OpenPlatformPkg is a separated EDK2 tree that contains platform support for ARM devices, and gets used by EDK2 when building the final UEFI firmware file (as EDK2 remains as core and platform independent code).
+
+Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards-hikey/OpenPlatformPkg](https://github.com/96boards-hikey/OpenPlatformPkg) (latest to be found at branch **hikey-aosp**).
 
 #### GRUB2
 
