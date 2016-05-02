@@ -57,7 +57,7 @@ In order to flash from scratch (recovery mode), download the following files:
 - [ptable-aosp-8g.img](http://builds.96boards.org/snapshots/reference-platform/components/uefi/latest/release/hikey/ptable-aosp-8g.img) for Android AOSP
 - [hisi-idt.py](https://raw.githubusercontent.com/96boards/burn-boot/master/hisi-idt.py) for the HiKey recovery tool
 
-The main difference between Debian and AOSP is the partition table that gets used, so you need to pick the right partition table (ptable*.img) and the right boot image for the distribution you want to use. Also, if you are using the **CircuitCo** HiKey, make sure to select the **4G** partition table files instead.
+The main difference between Debian and AOSP is the partition table that gets used, so you need to pick the right partition table (ptable-linux|aosp.img) and the right boot image for the distribution you want to use. Also, if you are using the **CircuitCo** HiKey, make sure to select the **4G** partition table files instead.
 
 For the boot files (from the reference builds):
 - [hikey-boot-linux-VERSION.uefi.img.gz](http://builds.96boards.org/snapshots/reference-platform/debian/latest/hikey/hikey-boot-linux-*.uefi.img.gz) for Debian
