@@ -91,7 +91,7 @@ $ git clone -b 96b/releases/2016.03 http://github.com/96boards/linux.git
 ```
 
 - Cloning the kernel may take a few minutes
-- If you already have a local clone of another kernel git tree, use _--reference <path/your/old/tree/.git>_ for a faster clone process
+- If you already have a local clone of another kernel git tree, use _--reference path/your/old/tree/.git for a faster clone process
 - Once kernel source has been cloned cd into its directory
 
 ```shell
