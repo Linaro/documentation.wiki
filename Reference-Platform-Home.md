@@ -25,6 +25,7 @@ Choose Consumer Edition or Enterprise Edition to start setting up your instructi
 #### Reference Software - Consumer Edition
 - [HiKey](https://github.com/linaro/documentation/wiki/Reference-Platform-HiKey-Home)
 - [DragonBoard™ 410c](https://github.com/linaro/documentation/wiki/Reference-Platform-DragonBoard™-410c-Home)
+- Bubblegum-96 Coming soon...
 
 #### Reference Software - Enterprise Edition
 - [D02](https://github.com/linaro/documentation/wiki/Reference-Platform-EE-D02-Home)
