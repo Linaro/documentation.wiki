@@ -296,7 +296,7 @@ dd if=/dev/zero of=boot-fat.uefi.img bs=512 count=131072
 sudo mkfs.fat -n "boot" boot-fat.uefi.img
 sudo mount -o loop,rw,sync boot-fat.uefi.img boot-fat
 sudo mkdir -p boot-fat/EFI/BOOT
-sudo cp fastboot.efi boot-fat/EFI/BOOT/fastboot.efi
+sudo cp ${EDK2_DIR}/Build/HiKey/RELEASE_GCC49/AARCH64/AndroidFastbootApp.efi boot-fat/EFI/BOOT/fastboot.efi
 sudo cp grubaa64.efi boot-fat/EFI/BOOT/grubaa64.efi
 sudo umount boot-fat
 sudo mv boot-fat.uefi.img hikey-boot-linux-VERSION.uefi.img
