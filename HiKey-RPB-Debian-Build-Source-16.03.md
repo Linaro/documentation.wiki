@@ -95,7 +95,7 @@ $ git clone -b 96b/releases/2016.03 http://github.com/96boards/linux.git
 - Once kernel source has been cloned cd into its directory
 
 ```shell
-$ cd kernel
+$ cd linux
 ```
 
 #### Step 5: Set the right kernel .config file
