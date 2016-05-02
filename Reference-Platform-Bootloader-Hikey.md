@@ -14,9 +14,9 @@ As part of the build process, l-loader incorporates 'bl1.bin' and 'bl2u.bin', an
 
 Reference implementation of the ARM Trusted Firmware, based on the open source [ARM Trusted Firmware](https://github.com/ARM-software/arm-trusted-firmware) project.
 
-Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards-hikey/arm-trusted-firmware.git](https://github.com/96boards-hikey/arm-trusted-firmware.git) (latest to be found at branch **hikey-aosp**).
+Since the changes required for HiKey are not yet upstream, a specific git tree is provided as part of the 96Boards github project, and can be found at [https://github.com/96boards-hikey/arm-trusted-firmware.git](https://github.com/96boards-hikey/arm-trusted-firmware.git) (latest to be found at branch **hikey**).
 
-The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is 'bl1.bin' plus 'bl2u.bin'.
+The ARM TF tree is meant to be built together with EDK2, and the binary containing the ARM TF code is 'bl1.bin'.
 
 #### Tianocore EDK2 - UEFI
 
@@ -252,8 +252,8 @@ export PATH="${PWD}/arm-tc/bin:${PWD}/arm64-tc/bin:$PATH"
 ```shell
 git clone -b hikey-aosp https://github.com/96boards-hikey/edk2.git
 git clone -b hikey-aosp https://github.com/96boards-hikey/OpenPlatformPkg.git
-git clone -b hikey-aosp https://github.com/96boards-hikey/arm-trusted-firmware.git
-git clone -b hikey-aosp https://github.com/96boards-hikey/l-loader.git
+git clone -b hikey https://github.com/96boards-hikey/arm-trusted-firmware.git
+git clone https://github.com/96boards-hikey/l-loader.git
 git clone git://git.linaro.org/uefi/uefi-tools.git
 ```
 
@@ -277,7 +277,6 @@ And bl1.bin with l-loader (ptable files are also created as part of the l-loader
 
 ```shell
 cd ../l-loader
-ln -s ${ATF_DIR}/build/hikey/release/bl2u.bin
 ln -s ${EDK2_DIR}/Build/HiKey/RELEASE_GCC49/FV/bl1.bin
 ln -s ${EDK2_DIR}/Build/HiKey/RELEASE_GCC49/FV/fip.bin
 make # requires sudo for creating the partition tables
