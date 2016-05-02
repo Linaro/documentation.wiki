@@ -74,7 +74,7 @@ $ tar -Jxvf gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu.tar.xz
 $ export PATH=~/Desktop/HiKey-16.03/gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu/bin/:$PATH
 #Check version
 $ aarch64-linux-gnu-gcc --version
-aarch64-linux-gnu-gcc (Linaro GCC 5.1-2015.08) 5.1.1 20150608
+aarch64-linux-gnu-gcc (Linaro GCC 5.3-2016.02) 5.3.1 20160113
 Copyright (C) 2015 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
@@ -91,6 +91,7 @@ $ git clone -b 96b/releases/2016.03 http://github.com/96boards/linux.git
 ```
 
 - Cloning the kernel may take a few minutes
+- If you already have a local clone of another kernel git tree, use _--reference <path/your/old/tree/.git>_ for a faster clone process
 - Once kernel source has been cloned cd into its directory
 
 ```shell
