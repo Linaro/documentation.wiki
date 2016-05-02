@@ -60,9 +60,9 @@ $ cd HiKey-16.03
 
 ```shell
 #Download
-$ wget http://releases.linaro.org/components/toolchain/binaries/latest-5.1/aarch64-linux-gnu/gcc-linaro-5.1-2015.08-x86_64_aarch64-linux-gnu.tar.xz
+$ wget http://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/aarch64-linux-gnu/gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu.tar.xz
 #Unzip
-$ tar -Jxvf gcc-linaro-5.1-2015.08-x86_64_aarch64-linux-gnu.tar.xz
+$ tar -Jxvf gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu.tar.xz
 ```
 
 #### Step 3: Export path to cross compiler tool and confirm version
@@ -71,7 +71,7 @@ $ tar -Jxvf gcc-linaro-5.1-2015.08-x86_64_aarch64-linux-gnu.tar.xz
 
 ```shell
 #Create path
-$ export PATH=~/Desktop/HiKey-16.03/gcc-linaro-5.1-2015.08-x86_64_aarch64-linux-gnu/bin/:$PATH
+$ export PATH=~/Desktop/HiKey-16.03/gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu/bin/:$PATH
 #Check version
 $ aarch64-linux-gnu-gcc --version
 aarch64-linux-gnu-gcc (Linaro GCC 5.1-2015.08) 5.1.1 20150608
