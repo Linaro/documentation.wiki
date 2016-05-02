@@ -225,7 +225,7 @@ By default, random serial number is generated in recovery mode. If user wants to
 The source code is available from:
 - [**l-loader**](https://github.com/96boards-hikey/l-loader)
 - [**ARM Trusted Firmware**](https://github.com/96boards-hikey/arm-trusted-firmware)
-- [**Tianocore EDK2 – UEFI**](https://github.com/96boards-hikey/edk2) and [**OpenPlatformPkg](https://github.com/96boards-hikey/OpenPlatformPkg)
+- [**Tianocore EDK2 – UEFI**](https://github.com/96boards-hikey/edk2) and [**OpenPlatformPkg**](https://github.com/96boards-hikey/OpenPlatformPkg)
 
 Since GRUB2 is currently consumed directly from the Debian package, debian package rebuild instructions applies.
 
