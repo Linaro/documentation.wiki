@@ -154,7 +154,7 @@ In case you want to force UEFI to always load the fastboot application first, ma
 
 ## Additional resources
 
-#### Using the UEFI Shell
+### Using the UEFI Shell
 
 To access the UEFI shell, simply interrupt the boot process after powering up your board (make sure you have UART access), and select the Shell option.
 
@@ -169,14 +169,14 @@ Shell> fastboot
 Android Fastboot mode - version 0.4. Press any key to quit
 ```
 
-#### Controlling Boot Order
+### Controlling Boot Order
 
 If auto boot feature is enabled, a predefined boot entry will be selected by default.
 
 Boot entries:
-# Android Fastboot App
-# Grub on eMMC
-# Grub on SD
+* Android Fastboot App
+* Grub on eMMC
+* Grub on SD
 
 By default, the predefined boot entry is 2. If jumper on pin5-6 of J15 is connect, the predefined boot entry is 1.
 
@@ -186,7 +186,7 @@ To change boot order for the case jumper not on pin5-6:
 sudo fastboot oem bootdevice [emmc|sd]
 ```
 
-#### Control Auto Boot
+### Control Auto Boot
 
 By default, auto boot feature is enabled, which means UEFI will automatically search and boot Grub 2. If you want to be able to interrupt UEFI booting (to use the UEFI shell), disable autoboot and it should give 10 seconds before booting.
 
@@ -202,7 +202,7 @@ To enable auto boot:
 sudo fastboot oem autoboot 1
 ```
 
-#### Set serial number in recovery mode
+### Set serial number in recovery mode
 
 Generate new serial number:
 
@@ -219,41 +219,41 @@ By default, random serial number is generated in recovery mode. If user wants to
 ## TODO
 
 - Explaining how to manually create the boot partition, and showing that the device tree file is critical for the boot process
-- Describing how to build everything from sources
 
 ## Building from source
 
 The source code is available from:
-- [**l-loader**](https://github.com/96boards/l-loader)
-- [**ARM Trusted Firmware**](https://github.com/96boards/arm-trusted-firmware)
-- [**Tianocore EDK2 – UEFI**](https://github.com/96boards/edk2)
+- [**l-loader**](https://github.com/96boards-hikey/l-loader)
+- [**ARM Trusted Firmware**](https://github.com/96boards-hikey/arm-trusted-firmware)
+- [**Tianocore EDK2 – UEFI**](https://github.com/96boards-hikey/edk2) and [**OpenPlatformPkg](https://github.com/96boards-hikey/OpenPlatformPkg)
 
 Since GRUB2 is currently consumed directly from the Debian package, debian package rebuild instructions applies.
 
 ### Build instructions
 
 Prerequisites:
-- GCC 4.9 cross-toolchain for Aarch64 available in your PATH
-   - You can download and use the Linaro GCC binary (Linaro GCC 4.9-2015.02), available at [http://releases.linaro.org/15.02/components/toolchain/binaries/aarch64-linux-gnu/gcc-linaro-4.9-2015.02-3-x86_64_aarch64-linux-gnu.tar.xz](http://releases.linaro.org/15.02/components/toolchain/binaries/aarch64-linux-gnu/gcc-linaro-4.9-2015.02-3-x86_64_aarch64-linux-gnu.tar.xz)
-- GCC 4.9 cross-toolchain for gnueabihf available in your PATH
-   - You can download and use the Linaro GCC binary (Linaro GCC 4.9-2015.02), available at [http://releases.linaro.org/15.02/components/toolchain/binaries/arm-linux-gnueabihf/gcc-linaro-4.9-2015.02-3-x86_64_arm-linux-gnueabihf.tar.xz](http://releases.linaro.org/15.02/components/toolchain/binaries/arm-linux-gnueabihf/gcc-linaro-4.9-2015.02-3-x86_64_arm-linux-gnueabihf.tar.xz)
+- GCC 5.3 cross-toolchain for Aarch64 available in your PATH
+   - You can download and use the Linaro GCC binary (Linaro GCC 5.3-2016.02), available at [http://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/aarch64-linux-gnu/gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu.tar.xz](http://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/aarch64-linux-gnu/gcc-linaro-5.3-2016.02-x86_64_aarch64-linux-gnu.tar.xz)
+- GCC 5.3 cross-toolchain for gnueabihf available in your PATH
+   - You can download and use the Linaro GCC binary (Linaro GCC 5.3-2016.02), available at [http://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/arm-linux-gnueabihf/gcc-linaro-5.3-2016.02-x86_64_arm-linux-gnueabihf.tar.xz](http://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/arm-linux-gnueabihf/gcc-linaro-5.3-2016.02-x86_64_arm-linux-gnueabihf.tar.xz)
 - GPT fdisk (gdisk package from your favorite distribution).
 
 #### Installing pre-built toolchain(s)
 
 ```shell
 mkdir arm-tc arm64-tc
-tar --strip-components=1 -C ${PWD}/arm-tc -xf gcc-linaro-arm-linux-gnueabihf-4.9-*_linux.tar.xz
-tar --strip-components=1 -C ${PWD}/arm64-tc -xf gcc-linaro-aarch64-linux-gnu-4.9-*_linux.tar.xz
+tar --strip-components=1 -C ${PWD}/arm-tc -xf gcc-linaro-5.3-*arm-linux-gnueabihf.tar.xz
+tar --strip-components=1 -C ${PWD}/arm64-tc -xf gcc-linaro-5.3-*aarch64-linux-gnu.tar.xz
 export PATH="${PWD}/arm-tc/bin:${PWD}/arm64-tc/bin:$PATH"
 ```
 
 #### Getting the source code
 
 ```shell
-git clone -b reference --depth 1 https://github.com/96boards/edk2.git linaro-edk2
-git clone -b reference --depth 1 https://github.com/96boards/arm-trusted-firmware.git
-git clone --depth 1 https://github.com/96boards/l-loader.git
+git clone -b hikey-aosp https://github.com/96boards-hikey/edk2.git
+git clone -b hikey-aosp https://github.com/96boards-hikey/OpenPlatformPkg.git
+git clone -b hikey-aosp https://github.com/96boards-hikey/arm-trusted-firmware.git
+git clone -b hikey-aosp https://github.com/96boards-hikey/l-loader.git
 git clone git://git.linaro.org/uefi/uefi-tools.git
 ```
 
@@ -261,26 +261,29 @@ git clone git://git.linaro.org/uefi/uefi-tools.git
 
 Building EDK2/UEFI is simple if built with the _uefi-tools.sh_ script, since it already incorporates the platform specific configs and binaries.
 
-To build EDK2/UEFI:
+To build EDK2/UEFI (use **-b** to select **RELEASE** or **DEBUG** build):
 
 ```shell
 export AARCH64_TOOLCHAIN=GCC49
-export EDK2_DIR=${PWD}/linaro-edk2
+export EDK2_DIR=${PWD}/edk2
+export ATF_DIR=${PWD}/arm-trusted-firmware
 export UEFI_TOOLS_DIR=${PWD}/uefi-tools
 cd ${EDK2_DIR}
-${UEFI_TOOLS_DIR}/uefi-build.sh -b RELEASE -a ../arm-trusted-firmware hikes
+rmdir OpenPlatformPkg; ln -s ../OpenPlatformPkg
+${UEFI_TOOLS_DIR}/uefi-build.sh -b RELEASE -a ${ATF_DIR} hikey
 ```
 
 And bl1.bin with l-loader (ptable files are also created as part of the l-loader Makefile):
 
 ```shell
 cd ../l-loader
+ln -s ${ATF_DIR}/build/hikey/release/bl2u.bin
 ln -s ${EDK2_DIR}/Build/HiKey/RELEASE_GCC49/FV/bl1.bin
 ln -s ${EDK2_DIR}/Build/HiKey/RELEASE_GCC49/FV/fip.bin
 make # requires sudo for creating the partition tables
 ```
 
-The files 'fip.bin', 'l-loader.bin' and 'ptable-linux.img' are now built. All the image files are in _$BUILD/l-loader_ directory. The Fastboot App is at _edk2/Build/HiKey/RELEASE_GCC49/AARCH64/AndroidFastbootApp.efi_.
+The files 'fip.bin', 'l-loader.bin' and 'ptable-linux-8g.img' are now built. All the image files are in _$BUILD/l-loader_ directory. The Fastboot App is at _edk2/Build/HiKey/RELEASE_GCC49/AARCH64/AndroidFastbootApp.efi_.
 
 #### EFI boot partition
 
