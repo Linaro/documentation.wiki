@@ -216,10 +216,6 @@ By default, random serial number is generated in recovery mode. If user wants to
 
 - Flashing l-loader.bin to the pseudopartitions is not enabled
 
-## TODO
-
-- Explaining how to manually create the boot partition, and showing that the device tree file is critical for the boot process
-
 ## Building from source
 
 The source code is available from:
