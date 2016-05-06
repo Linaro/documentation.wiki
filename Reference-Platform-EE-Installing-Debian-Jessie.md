@@ -297,6 +297,8 @@ Press 'e' to edit the selected item, or 'c' for a command prompt.
 
 Now just hit enter and wait for the kernel and initrd to load, which automatically loads the installer and provides you the installer console menu, so you can finally install Debian.
 
+**NOTE - Cello Only:** The network driver **r8169** needs an additional module parameter for a functional 64-bit DMA operation ([related kernel change](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/?id=4300e8c7f64d95a80ffa7d98d98738f41546bc30)), so please edit your grub boot parameter by pressing _e_ at the selected boot line, and add _r8169.use_dac=1_ in the end of the linux line. To boot, simply press _Control + x_.
+
 You should see the following:
 
 ```shell
@@ -331,6 +333,13 @@ Starting system log daemon: syslogd, klogd.
 ### Finishing the installation
 
 For using the installer, please check the documentation available at [https://www.debian.org/releases/jessie/arm64/ch06.html.en](https://www.debian.org/releases/jessie/arm64/ch06.html.en)
+
+**NOTE - Cello Only:** In case your mac address is empty (e.g. early boards), you will be required to change your default network mac address in order to proceed with the network install. Please open a shell after booted the installer (the installer offers the shell option at the first menu), and change the mac address as described below. Once changed, simply proceed with the install process.
+
+```
+~ # ip link set dev enp1s0 address de:5e:60:e4:6b:1f
+~ # exit
+```
 
 Once the installation is completed, you should be able to simply reboot the system in order to boot your new Debian system.
 
