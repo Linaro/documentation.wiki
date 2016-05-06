@@ -1,4 +1,4 @@
-## Installing Debian "Jessie" 8.3
+## Installing Debian "Jessie" 8.4
 
 This guide is not to be a replacement of the official Debian Installer documentation, but instead be a quick walkthrough for the network installer. You can find the original documentation at [https://www.debian.org/releases/jessie/arm64/index.html.en](https://www.debian.org/releases/jessie/arm64/index.html.en)
 
