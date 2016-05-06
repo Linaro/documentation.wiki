@@ -10,7 +10,7 @@
 
 Due several bugs with the stock firmware, we're unable to install the reference distros simply because we can't yet get network (on-board/pci-e/usb) to work.
 
-Please check bugs [2194](https://bugs.linaro.org/show_bug.cgi?id=2194), [2195](https://bugs.linaro.org/show_bug.cgi?id=2195), [2196](https://bugs.linaro.org/show_bug.cgi?id=2196) and [2197](https://bugs.linaro.org/show_bug.cgi?id=2197).
+Please check bugs [2194](https://bugs.linaro.org/show_bug.cgi?id=2194), [2195](https://bugs.linaro.org/show_bug.cgi?id=2195)and  [2196](https://bugs.linaro.org/show_bug.cgi?id=2196).
 
 ### Boot Firmware
 
