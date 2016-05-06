@@ -343,6 +343,16 @@ For using the installer, please check the documentation available at [https://ww
 
 Once the installation is completed, you should be able to simply reboot the system in order to boot your new Debian system.
 
+**NOTE - Cello Only:** If you had to set a valid mac address during the installer, you will be required to also set the mac address in debian, after your first boot. Please change _/etc/network/interfaces_ and add your mac address again, like below:
+
+```
+root@debian:~# cat /etc/network/interfaces
+...
+allow-hotplug enp1s0
+iface enp1s0 inet dhcp
+  hwaddress ether de:5e:60:e4:6b:1f
+```
+
 ### Automating the installation using preseeding
 
 Preseeding provides a way to set answers to questions asked during the installation process, without having to manually enter the answers while the installation is running. This makes it possible to fully automate the installation over network, when used together with the debian-installer.
