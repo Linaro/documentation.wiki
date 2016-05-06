@@ -8,9 +8,9 @@
 
 ### Critical Bug List
 
-Due several bugs with the stock firmware, we're unable to install the reference distros simply because we can't yet get network (on-board/pci-e/usb) to work.
+As both USB and the PCIe slot are not yet functional (hardware issues), the only way to currently start the installer is via SATA (CD-ROM, or flashed in a SATA disk). Once we get a functional Realtek UEFI driver, it will also be possible to PXE boot the installer.
 
-Please check bugs [2194](https://bugs.linaro.org/show_bug.cgi?id=2194), [2195](https://bugs.linaro.org/show_bug.cgi?id=2195) and  [2196](https://bugs.linaro.org/show_bug.cgi?id=2196).
+Please also check bugs [2194](https://bugs.linaro.org/show_bug.cgi?id=2194), [2195](https://bugs.linaro.org/show_bug.cgi?id=2195) and  [2196](https://bugs.linaro.org/show_bug.cgi?id=2196) for the known issues.
 
 ### Boot Firmware
 
