@@ -273,7 +273,7 @@ dd if=/dev/zero of=FIRMWARE.ROM ibs=512K count=23 obs=1M oflag=append conv=notru
 Connect the SPI cable, unplug the power cord and flash SPI:
 
 ```shell
-sudo flashrom -p ft2232_spi:type=2232h,port=A,divisor=4 -c "MX25L12835F/MX25L12845E/MX25L12865E" -w FIRMWARE.rom
+sudo flashrom -p ft2232_spi:type=2232h,port=A,divisor=2 -c "MX25L12835F/MX25L12845E/MX25L12865E" -w FIRMWARE.rom
 ```
 
 Then just power cycle the board, and it should boot with the new firmware.
