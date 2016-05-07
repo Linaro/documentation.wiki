@@ -236,7 +236,9 @@ On EBL fs1 is for USB first partition, while fs0 the ramdisk.
 
 ##### Clean flash
 
-Use [DediProg SF100](http://www.dediprog.com/pd/spi-flash-solution/sf100) to flash the firmware via SPI, by plugging the  programming unit into the Overdrive board 2x4 pin header labeled SCP SPI (J5).
+###### DediProg SF100
+
+Use [DediProg SF100](http://www.dediprog.com/pd/spi-flash-solution/sf100) to flash the firmware via SPI, by plugging the programming unit into the Overdrive/Husky/Cello board 2x4 pin header (labeled SCP SPI J5 on Overdrive).
 
 The Dediprog flashing tool is also available for Linux, please check for [https://github.com/DediProgSW/SF100Linux](https://github.com/DediProgSW/SF100Linux) for build and use instructions.
 
@@ -250,6 +252,28 @@ Now just flash the new firmware:
 
 ```shell
 dpcmd --type MX25L12835F -p FIRMWARE.rom
+```
+
+Then just power cycle the board, and it should boot with the new firmware.
+
+###### SPI Hook
+
+Use [SPI Hook](http://www.tincantools.com/SPI_Hook.html) and _flashrom_ to flash the firmware via SPI, by plugging the programming unit into the Overdrive/Husky/Cello board 2x4 pin header (labeled SCP SPI J5 on Overdrive).
+
+In order to use SPI Hook, make sure _flashrom_ is recent enough. This utility is used to identify, read, write, verify and erase flash chips. You can find the _flashrom_ package in most Linux distributions, but make sure the version at least v.0.9.8. If older, please just build latest from source, by going to [flashrom Downloads](https://www.flashrom.org/Downloads)
+
+Depending on the size of the firmware image, flashrom might not be able to flash as it will complain that the size of the image is not a perfect match for the size of the SPI (partial flash only supported via the use of layouts). One easy way is just appending 0s at the end of the file, until it got the right size.
+
+Example for the 4.5M based firmware:
+
+```shell
+dd if=/dev/zero of=FIRMWARE.ROM ibs=512K count=23 obs=1M oflag=append conv=notrunc
+```
+
+Connect the SPI cable, unplug the power cord and flash SPI:
+
+```shell
+sudo flashrom -p ft2232_spi:type=2232h,port=A,divisor=4 -c "MX25L12835F/MX25L12845E/MX25L12865E" -w FIRMWARE.rom
 ```
 
 Then just power cycle the board, and it should boot with the new firmware.
