@@ -1,7 +1,3 @@
-[<<< Back to Reference Platform Home](https://github.com/linaro/documentation/wiki/Reference-Platform-Home#)
-
-***
-
 ### D02
 
 ***
