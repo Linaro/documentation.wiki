@@ -219,9 +219,10 @@ Now follow the steps below in order to fetch and flash the new firmware:
 There are 2 options for updating the firmware, first via network and the second via USB storage.
 
 Network upgrade:
+
 1. Make sure the built firmware is available in your FTP server ('PV660D02.fd')
 2. Stop UEFI boot, select 'Boot Manager' then 'Embedded Boot Loader (EBL)'
-3 Download and flash the firmware file from the FTP server:
+3. Download and flash the firmware file from the FTP server:
 'biosupdate <server ip> -u <user> -p <password> -f <UEFI image file name> master', like
 'D02 > biosupdate 10.0.0.10 -u anonymous -p anonymous -f PV660D02.fd master'
 4. Exit the EBL console and reboot the board
