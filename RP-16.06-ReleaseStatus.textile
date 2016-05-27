@@ -21,8 +21,15 @@ h3. Release Backlog
 
 Available at "google docs":https://docs.google.com/document/d/1utMREYtMKmC0eRM3duWCNTJ1oMNPPxMnvB_TTUOcWqg/edit (needs Linaro account due to confidential information).
 
-Public goals:
-* TBD
+h3. Images
+
+h4. Pre-RC1
+
+Reference Platform Kernel: "4.4.0-124-arm64_4.4.11.linaro.124":http://repo.linaro.org/ubuntu/linaro-staging/pool/main/l/linux/
+Debian Installer (*staging*): "94":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/94
+CentOS Installer (*staging*): "7":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/7/
+UEFI: "74":https://builds.96boards.org/snapshots/reference-platform/components/uefi/74/
+CE Debian RPB (*staging*): "97":https://builds.96boards.org/snapshots/reference-platform/debian/97/
 
 h3. Out of Scope / Next Release
 
