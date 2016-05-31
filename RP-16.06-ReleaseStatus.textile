@@ -26,9 +26,10 @@ h3. Images
 h4. Pre-RC1
 
 Reference Platform Kernel: "4.4.0-125-arm64_4.4.11.linaro.125":http://repo.linaro.org/ubuntu/linaro-staging/pool/main/l/linux/
-Debian Installer (*staging*): "96":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/96
 CentOS Installer (*staging*): "11":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/11/
 UEFI: "78":https://builds.96boards.org/snapshots/reference-platform/components/uefi/78/
+
+Debian Installer (*staging*): "96":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/96
 CE Debian RPB (*staging*): "98":https://builds.96boards.org/snapshots/reference-platform/debian/98/
 
 h3. Current Issues / Bugs
