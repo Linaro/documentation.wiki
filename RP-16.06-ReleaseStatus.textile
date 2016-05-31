@@ -38,6 +38,7 @@ Bugs per hardware platform:
  * "*Dragonboard410c*":https://goo.gl/c3K242
  * "*Cello/Overdrive*":https://goo.gl/CXTDbw
  * "*APM/HP-m400*":https://goo.gl/5hhs0l
+ * "*D02*":https://goo.gl/P87Q5z
 
 h3. Out of Scope / Next Release
 
