@@ -35,7 +35,7 @@ h3. Out of Scope / Next Release
 
 h3. Current Issues / Bugs
 
-Bugs per board/component:
+Bugs per hardware platform:
  * "*HiKey*":https://goo.gl/Rlu59c
  * "*Dragonboard410c*":https://goo.gl/c3K242
  * "*Cello/Overdrive*":https://goo.gl/CXTDbw
