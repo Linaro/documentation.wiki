@@ -26,11 +26,17 @@ h3. Images
 h4. Pre-RC1
 
 Reference Platform Kernel: "4.4.0-124-arm64_4.4.11.linaro.124":http://repo.linaro.org/ubuntu/linaro-staging/pool/main/l/linux/
-Debian Installer (*staging*): "94":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/94
-CentOS Installer (*staging*): "7":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/7/
-UEFI: "74":https://builds.96boards.org/snapshots/reference-platform/components/uefi/74/
-CE Debian RPB (*staging*): "97":https://builds.96boards.org/snapshots/reference-platform/debian/97/
+Debian Installer (*staging*): "96":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/96
+CentOS Installer (*staging*): "8":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/8/
+UEFI: "78":https://builds.96boards.org/snapshots/reference-platform/components/uefi/78/
+CE Debian RPB (*staging*): "98":https://builds.96boards.org/snapshots/reference-platform/debian/98/
 
 h3. Out of Scope / Next Release
 
 h3. Current Issues / Bugs
+
+Bugs per board/component:
+ * "*HiKey Bugs*":https://goo.gl/Rlu59c
+ * "*Dragonboard410c*":https://goo.gl/c3K242
+ * "*Cello/Overdrive*":https://goo.gl/CXTDbw
+ * "*APM/HP-m400*":https://goo.gl/5hhs0l
