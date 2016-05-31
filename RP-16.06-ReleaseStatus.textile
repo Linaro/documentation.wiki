@@ -31,8 +31,6 @@ CentOS Installer (*staging*): "8":https://builds.96boards.org/snapshots/referenc
 UEFI: "78":https://builds.96boards.org/snapshots/reference-platform/components/uefi/78/
 CE Debian RPB (*staging*): "98":https://builds.96boards.org/snapshots/reference-platform/debian/98/
 
-h3. Out of Scope / Next Release
-
 h3. Current Issues / Bugs
 
 Bugs per hardware platform:
@@ -40,3 +38,7 @@ Bugs per hardware platform:
  * "*Dragonboard410c*":https://goo.gl/c3K242
  * "*Cello/Overdrive*":https://goo.gl/CXTDbw
  * "*APM/HP-m400*":https://goo.gl/5hhs0l
+
+h3. Out of Scope / Next Release
+
+ * Support for Bubblegum-96 will not be part of the 16.06 release, lack of 4.4-based kernel
