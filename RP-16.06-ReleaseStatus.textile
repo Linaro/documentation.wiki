@@ -34,7 +34,6 @@ CE Debian RPB (*staging*): "99":https://builds.96boards.org/snapshots/reference-
 h5. Known issues
 
 * D02 is not yet functional, as UEFI-SAS support is still unstable, see bug "2286":https://bugs.linaro.org/show_bug.cgi?id=2286 for more details
-h3. Current Issues / Bugs
 
 h5. Bugs per hardware platform:
  * "*HiKey*":https://goo.gl/Rlu59c
