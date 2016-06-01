@@ -31,12 +31,12 @@ UEFI: "78":https://builds.96boards.org/snapshots/reference-platform/components/u
 Debian Installer (*staging*): "100":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/100
 CE Debian RPB (*staging*): "99":https://builds.96boards.org/snapshots/reference-platform/debian/99/
 
-h5. Known issues and bugs
+h5. Known issues
 
 * D02 is not yet functional, as UEFI-SAS support is still unstable, see bug "2286":https://bugs.linaro.org/show_bug.cgi?id=2286 for more details
 h3. Current Issues / Bugs
 
-Bugs per hardware platform:
+h5. Bugs per hardware platform:
  * "*HiKey*":https://goo.gl/Rlu59c
  * "*Dragonboard410c*":https://goo.gl/c3K242
  * "*Cello/Overdrive*":https://goo.gl/CXTDbw
