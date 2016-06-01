@@ -25,11 +25,12 @@ h3. Images
 
 h4. Release Candidate 1
 
-Reference Platform Kernel: "4.4.0-125-arm64_4.4.11.linaro.125":http://repo.linaro.org/ubuntu/linaro-staging/pool/main/l/linux/
-CentOS Installer (*staging*): "11":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/11/
-UEFI/EDK2: "78":https://builds.96boards.org/snapshots/reference-platform/components/uefi/78/
-Debian Installer (*staging*): "100":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/100
-CE Debian RPB (*staging*): "99":https://builds.96boards.org/snapshots/reference-platform/debian/99/
+*Reference Platform Kernel:* "4.4.0-125-arm64_4.4.11.linaro.125":http://repo.linaro.org/ubuntu/linaro-staging/pool/main/l/linux/
+*CentOS Installer (staging):* "11":https://builds.96boards.org/snapshots/reference-platform/components/centos-installer-staging/11/
+*UEFI/EDK2:* "78":https://builds.96boards.org/snapshots/reference-platform/components/uefi/78/
+*Debian Installer (staging):* "100":https://builds.96boards.org/snapshots/reference-platform/components/debian-installer-staging/100
+*CE Debian RPB (staging) - HiKey:* "98":https://builds.96boards.org/snapshots/reference-platform/debian/98/
+*CE Debian RPB (staging) - DB410c:* "98":https://builds.96boards.org/snapshots/reference-platform/debian/98/
 
 h5. Known issues
 
