@@ -116,9 +116,24 @@ The output file:
 
 - `Build/Pv660D02/DEBUG_GCC49/FV/PV660D02.fd`
 
-#### Building UEFI/EDK2 for Overdrive
+#### Building UEFI/EDK2 for Overdrive / HuskyBoard / Cello
 
-TODO
+```shell
+export AARCH64_TOOLCHAIN=GCC49
+export LINARO_EDK2_DIR=${PWD}/edk2
+export UEFI_TOOLS_DIR=${PWD}/uefi-tools
+```
+
+Since support is now available in the OpenPlatformPkg upstream tree, just proceed with the build:
+
+```shel
+cd ${LINARO_EDK2_DIR}
+${UEFI_TOOLS_DIR}/uefi-build.sh -b DEBUG overdrive
+```
+
+The output file:
+
+- `Build/Overdrive/DEBUG_GCC49/FV/STYX_ROM.fd`
 
 ### Flashing
 
