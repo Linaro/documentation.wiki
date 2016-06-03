@@ -18,7 +18,7 @@ Fedora/CentOS/RHEL:
 yum install dnsmasq
 ```
 
-This guide assumes you already know the network interface that will provide the DHCP/TFTP/PXE functionality for the target device. In this case, we are using @eth1@ as our secondary interface, with address @192.168.3.1@.
+This guide assumes you already know the network interface that will provide the DHCP/TFTP/PXE functionality for the target device. In this case, we are using _eth1_ as our secondary interface, with address _192.168.3.1_.
 
 Following is the /etc/dnsmasq.conf providing the required functionality for PXE:
 
